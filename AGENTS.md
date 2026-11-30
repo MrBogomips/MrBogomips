@@ -6,8 +6,8 @@ The GitHub profile repository of `MrBogomips`: `README.md` at the root is render
 https://github.com/MrBogomips. There is no code, build, lint or test suite. The only deliverable
 is `README.md`, and it must keep that exact name and location to show on the profile.
 
-The personal blog is not here: it lives in its own repository, `MrBogomips/blog`. The local
-branches `blog-export` and `feature/quantum-blog-astro` are leftovers from before the move.
+The personal blog is not here: it is published at https://mrbogomips.github.io/ from its own
+repository, `MrBogomips/MrBogomips.github.io`.
 
 ## README conventions
 
