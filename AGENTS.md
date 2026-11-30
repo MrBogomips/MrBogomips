@@ -12,12 +12,15 @@ branches `blog-export` and `feature/quantum-blog-astro` are leftovers from befor
 ## README conventions
 
 - **Voice**: geeky, terse, first person, link-led. The opener is a C# snippet, the OSS heading is
-  `` `git log --author=me` ``, the closing section is a YAML "runtime config". Keep that register.
-- **OSS list**: grouped by theme under bold, emoji-prefixed group titles. Each entry is
-  `- <emoji> **[name](link)** — <one or two sentences>. MIT.` (licence stated only when verified).
-- The `claude-plugins` marketplace (`mrbogomips`) leads the coding-agents group, with its install
-  commands and the plugins it serves. Plugin descriptions follow the marketplace's own
-  README and `marketplace.json` in `MrBogomips/claude-plugins`.
+  `` `git log --author=me` ``, the closing section is a YAML "runtime config" of links. Keep that register.
+- **The blog owns the content.** Who I am, the name, and each project's description live on the blog,
+  `https://mrbogomips.github.io/` (About, `/ai/`, `/projects/`). The README never repeats them: it is
+  a short index that links to the blog.
+- **OSS list**: grouped as the blog groups them, each group title in bold linking to its blog page
+  (`/ai/`, `/projects/`). Entries are bare links, several per line joined by ` · `: no descriptions.
+  A project links to its docs site when it has one, otherwise to its repository.
+- The `claude-plugins` marketplace (`mrbogomips`) leads the AI group, with its one-line install command.
+- A new project goes on the blog first, then into this index.
 - English only. No client names, no badges, no GitHub-stats cards or widgets (a stats widget
   was removed as unreliable).
 - Before committing, check every link in the README:
