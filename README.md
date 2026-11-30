@@ -30,5 +30,4 @@ blog: https://mrbogomips.github.io/
 articles: https://mrbogomips.github.io/articles/
 feeds: [https://mrbogomips.github.io/rss.xml, https://mrbogomips.github.io/atom.xml]
 linkedin: https://linkedin.com/in/giovannicostagliola
-email: giovanni.costagliola@gmail.com
 ```
