@@ -20,7 +20,7 @@ This is just the index of my open-source projects; each has an entry on the blog
 
 **[Functional .NET and other projects](https://mrbogomips.github.io/projects/)**
 
-- [Bogoware](https://github.com/bogoware) org: [Monads](https://bogoware.github.io/Monads/) · [Localization](https://bogoware.github.io/Localization/) · [Moneta](https://github.com/bogoware/Moneta)
+- [Bogoware](https://github.com/bogoware) org: [Monads](https://bogoware.github.io/Monads/) · [Localization](https://bogoware.github.io/Localization/)
 - [kb-fx](https://github.com/MrBogomips/kb-fx), your keyboard as an instrument
 
 ### Runtime config
