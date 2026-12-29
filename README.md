@@ -15,8 +15,8 @@ This is just the index of my open-source projects; each has an entry on the blog
 - [claude-plugins](https://github.com/MrBogomips/claude-plugins), the `mrbogomips` marketplace: `/plugin marketplace add MrBogomips/claude-plugins`
 - [agent-orchestration](https://mrbogomips.github.io/agent-orchestration/): [session-hub](https://mrbogomips.github.io/agent-orchestration/session-hub/) · [model-router](https://mrbogomips.github.io/agent-orchestration/model-router/)
 - [harness-maker](https://github.com/MrBogomips/harness-maker) · [askboard](https://github.com/MrBogomips/askboard) · [herdr-tools](https://mrbogomips.github.io/herdr-tools/) · [zsh-claude-oneshot](https://github.com/MrBogomips/zsh-claude-oneshot)
-- [skills](https://mrbogomips.github.io/skills/) · [eng-skills](https://mrbogomips.github.io/eng-skills/) · [pm-skills](https://mrbogomips.github.io/pm-skills/) · [eng-artifacts](https://github.com/MrBogomips/eng-artifacts) · [pm-artifacts](https://github.com/MrBogomips/pm-artifacts)
-- [kaizen](https://github.com/MrBogomips/skills/tree/main/kaizen) · [personal-voice](https://github.com/MrBogomips/skills/tree/main/personal-voice) · [skill-maker](https://github.com/MrBogomips/skills/tree/main/skill-maker)
+- [bogoskills](https://mrbogomips.github.io/skills/) · [eng-skills](https://mrbogomips.github.io/eng-skills/) · [pm-skills](https://mrbogomips.github.io/pm-skills/) · [eng-artifacts](https://github.com/MrBogomips/eng-artifacts) · [pm-artifacts](https://github.com/MrBogomips/pm-artifacts)
+- [kaizen](https://github.com/MrBogomips/skills/tree/main/kaizen) · [personal-voice](https://github.com/MrBogomips/skills/tree/main/personal-voice) · [bogostudio](https://github.com/MrBogomips/skills/tree/main/bogostudio)
 
 **[Functional .NET and other projects](https://mrbogomips.github.io/projects/)**
 
